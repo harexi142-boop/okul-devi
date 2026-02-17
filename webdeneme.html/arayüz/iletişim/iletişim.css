@@ -1,0 +1,90 @@
+body{
+    background-color: rgb(150, 149, 156);
+}
+ul{
+    background-color: rgb(89, 88, 93);/* 54, 56, 59 */
+}
+ul li{
+    padding: 15px;
+    display: inline-block;
+    width: 100px;
+    margin-left: -40px;
+    margin-right: 35px;
+}
+li:hover{
+    background-color: rgb(71, 71, 78);
+    transition: 0.30s;   
+}
+a{
+    text-decoration: none;
+    color:rgb(0, 204, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#bir-ul{
+    position: absolute;
+    z-index: 1;
+    display: none;
+    margin-top: 15px;
+    margin-left: -15px;
+    width: 90px ;
+    height: 201px;
+    background-color: rgb(89, 88, 93);
+}
+li:hover #bir-ul{
+    display: block;
+}
+/* -------------------------------------------------------- */
+
+.ana{
+    width: 400px; height: 570px;
+    background-color: rgb(123, 122, 128);
+    border: 5px solid rgb(0, 0, 0) ;
+    border-radius: 20px;
+    display: block;
+}
+.ad{
+    width: 200px; height: 50px;
+    background-color: rgb(123, 122, 128);
+    border: 5px solid rgb(0, 0, 0) ;
+    border-radius: 20px;
+    display: block;
+    margin-top: 5px
+}
+.posta{
+    width: 200px; height: 50px;
+    background-color: rgb(123, 122, 128);
+    border: 5px solid rgb(0, 0, 0) ;
+    border-radius: 20px;
+    display: block;
+        margin-top: 5px
+}
+.tel{
+    width: 200px; height: 50px;
+    background-color: rgb(123, 122, 128);
+    border: 5px solid rgb(0, 0, 0) ;
+    border-radius: 20px;
+    display: block;
+        margin-top: 5px
+}
+.konu{
+    width: 200px; height: 50px;
+    background-color: rgb(123, 122, 128);
+    border: 5px solid rgb(0, 0, 0) ;
+    border-radius: 20px;
+    display: block;
+        margin-top: 5px
+}
+.mesaj{
+    width: 200px; height: 120px;
+    background-color: rgb(123, 122, 128);
+    border: 5px solid rgb(0, 0, 0) ;
+    border-radius: 20px;
+    display: block;
+        margin-top: 5px
+}
+.gönder{
+    background-color: rgb(123, 122, 128);
+    border: 5px solid rgb(0, 0, 0) ;
+    display: inline-block;
+    margin-top: 5px
+}
